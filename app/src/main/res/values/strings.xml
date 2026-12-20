@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">YouTube Video Search</string>
+    <string name="search_hint">Search YouTube videos...</string>
+    <string name="search_button">Search</string>
+    <string name="video_thumbnail_desc">Video thumbnail</string>
+    <string name="no_description">No description available.</string>
+
+    <string name="msg_empty_query">Please enter a search term.</string>
+    <string name="msg_no_network">No internet connection. Check your network and try again.</string>
+    <string name="msg_no_results">No videos found for your search.</string>
+    <string name="msg_invalid_api_key">Invalid or missing YouTube API key.</string>
+    <string name="msg_quota_exceeded">YouTube API daily quota exceeded. Try again later.</string>
+    <string name="msg_request_failed">Could not load videos. Please try again.</string>
+
+    <string-array name="sort_options">
+        <item>Sort: Relevance</item>
+        <item>Sort: View Count</item>
+        <item>Sort: Rating</item>
+        <item>Sort: Upload Date</item>
+    </string-array>
+
+    <string-array name="duration_options">
+        <item>Duration: Any</item>
+        <item>Short (under 4m)</item>
+        <item>Medium (4-20m)</item>
+        <item>Long (over 20m)</item>
+    </string-array>
+</resources>
